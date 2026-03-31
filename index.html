@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>আমাদের ৫ বছরের গল্প - জারিন ❤️</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;600&display=swap');
+        body, html { height: 100%; margin: 0; font-family: 'Hind Siliguri', sans-serif; background-color: #fff5f6; overflow: hidden; }
+        .slide { position: absolute; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; opacity: 0; transition: 0.8s; visibility: hidden; }
+        .active { opacity: 1; visibility: visible; }
+        .box { background: white; padding: 35px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); max-width: 450px; width: 85%; text-align: center; }
+        h1 { color: #ff4d6d; font-size: 1.8rem; margin-bottom: 15px; }
+        p { color: #444; font-size: 1.1rem; line-height: 1.6; }
+        .btn { background: #ff4d6d; color: white; padding: 12px 25px; border: none; border-radius: 15px; cursor: pointer; font-weight: 600; margin-top: 20px; }
+        img { width: 140px; margin-bottom: 15px; }
+        .highlight { color: #d63384; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="slide active" id="s1">
+        <div class="box">
+            <img src="https://media.tenor.com/vH79n42B8-QAAAAj/mochi-cat.gif">
+            <h1>শুনো যারিন... ❤️</h1>
+            <p>আমাদের ৫ বছরের এই দীর্ঘ পথচলা কি এতোটাই ঠুনকো? এসো, কিছু মুহূর্ত আবার নতুন করে দেখি...</p>
+            <button class="btn" onclick="go(1)">পেছনে ফিরে যাই</button>
+        </div>
+    </div>
+
+    <div class="slide" id="s2">
+        <div class="box">
+            <img src="https://media.tenor.com/A6jA8zH_jVwAAAAj/mochi-peach.gif">
+            <h1>২০২১: সেই লকডাউন</h1>
+            <p>ইকবাল স্যারের অনলাইন কোচিং-এ আমি ছিলাম তোমার লেখার <span class="highlight">"অনুলিপন"</span> বা কপি করার সেই ছেলেটি। মনে আছে সেই শুরুটা?</p>
+            <button class="btn" onclick="go(2)">তারপর কি হলো?</button>
+        </div>
+    </div>
+
+    <div class="slide" id="s3">
+        <div class="box">
+            <img src="https://media.tenor.com/bK4YF5YJ20AAAAAj/peachcat-texting.gif">
+            <h1>শক্ত বন্ধন</h1>
+            <p>আঙ্কেল হয়তো আমায় দায়িত্ব দিয়েই চলে গেছেন। ক্লাস ১০ম থেকে বিশ্ববিদ্যালয়—কতো ঝড় ঝাপটা পেরিয়ে আমরা একে অপরের হয়েছিলাম।</p>
+            <button class="btn" onclick="go(3)">আমাদের সেই দিনগুলো...</button>
+        </div>
+    </div>
+
+    <div class="slide" id="s4">
+        <div class="box">
+            <img src="https://media.tenor.com/Yw1qTjFvCjgAAAAj/peachcat-happy.gif">
+            <h1>৫ ফেব্রুয়ারি ২০২৬</h1>
+            <p>বিয়ের প্রস্তাব আসতে থাকলেও তুমি ছিলে অটল। ৫ ফেব্রুয়ারি আমরা বিয়ে করলাম। আমাদের স্বপ্নগুলো তো সত্যি হলো!</p>
+            <button class="btn" onclick="go(4)">কিন্তু এখন কেন এমন?</button>
+        </div>
+    </div>
+
+    <div class="slide" id="s5">
+        <div class="box">
+            <img src="https://media.tenor.com/N6Fw32qS9fMAAAAj/mochi-peach.gif">
+            <h1>৮ মাসের বড় হওয়া...</h1>
+            <p>তুমি বড় না ছোট, তাতে কি আমাদের ভালোবাসা বদলে যাবে? আমি কখনো তোমাকে <span class="highlight">"বিরক্ত"</span> বলিনি যারিন।</p>
+            <button class="btn" onclick="go(5)">আমার শেষ কথা শোনো</button>
+        </div>
+    </div>
+
+    <div class="slide" id="s6">
+        <div class="box">
+            <img src="https://media.tenor.com/fNl5Dk2F-rAAAAAj/peachcat-pouting.gif">
+            <h1>ফিরে এসো ❤️</h1>
+            <p>আমি তোমাকে আগের মতোই ভালোবাসি। তুমি ছাড়া আমার সব স্মৃতি অর্থহীন। আমাদের এই <span class="highlight">Kintsugi</span> বা ভাঙা বন্ধনটাকে সোনা দিয়ে জোড়া লাগাই চলো।</p>
+            <h1 style="color:#d63384">তুমি থাকবে তো আমার সাথে?</h1>
+        </div>
+    </div>
+
+    <script>
+        function go(n) {
+            document.getElementById('s' + n).classList.remove('active');
+            document.getElementById('s' + (n+1)).classList.add('active');
+        }
+    </script>
+</body>
+</html>
